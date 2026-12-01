@@ -12,7 +12,7 @@ require (
 	github.com/hedzr/cmdr-loaders v1.4.9
 	github.com/hedzr/cmdr/v2 v2.2.9
 	github.com/hedzr/is v0.9.11
-	github.com/hedzr/store v1.4.9
+	github.com/hedzr/store v1.4.11
 	gopkg.in/hedzr/errors.v3 v3.3.5
 )
 
@@ -23,8 +23,8 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/hashicorp/hcl/v2 v2.25.0 // indirect
-	github.com/hedzr/evendeep v1.4.9 // indirect
-	github.com/hedzr/logg v0.9.10 // indirect
+	github.com/hedzr/evendeep v1.4.11 // indirect
+	github.com/hedzr/logg v0.9.11 // indirect
 	github.com/hedzr/store/codecs/hcl v1.4.9 // indirect
 	github.com/hedzr/store/codecs/hjson v1.4.9 // indirect
 	github.com/hedzr/store/codecs/json v1.4.9 // indirect
