@@ -1,7 +1,7 @@
 github.com/hedzr/is v0.9.11 h1:BawkVbcg+JH8laaBfSFLnobUZctYBmnvnwz1Mdlbp+A=
 github.com/hedzr/is v0.9.11/go.mod h1:YLNrbNUZkWBf6cOlXu0+PC2EPNiyzRcG7+fflvkC3/M=
-github.com/hedzr/logg v0.9.10 h1:ti7bpkVZEnj1AIXQTKA2rJK7+80+jOh20Zyw2ZRdkes=
-github.com/hedzr/logg v0.9.10/go.mod h1:KdF86qAnb379d7/fsGSkJFgrmRGeKKl2x62EDqmp0ug=
+github.com/hedzr/logg v0.9.11 h1:QkXwIt76XoKUzpqf0k0ZO4Yv/7b22iMQVpT6z2emY5M=
+github.com/hedzr/logg v0.9.11/go.mod h1:C0I36SXLJ96YQ1/HKHASHI6z5u4zmUTy58ESicjeXBc=
 github.com/lib/pq v1.12.3 h1:tTWxr2YLKwIvK90ZXEw8GP7UFHtcbTtty8zsI+YjrfQ=
 github.com/lib/pq v1.12.3/go.mod h1:/p+8NSbOcwzAEI7wiMXFlgydTwcgTr3OSKMsD2BitpA=
 golang.org/x/net v0.63.0 h1:HCoTmNh9EpD1PpK8gBNFY4gcTY4N+KQEO8ylfIKqFJ0=
