@@ -13,7 +13,7 @@ replace github.com/hedzr/cmdr-addons/v2 => ../
 require (
 	github.com/hedzr/cmdr-addons/v2 v2.2.9
 	github.com/hedzr/is v0.9.11
-	github.com/hedzr/logg v0.9.10
+	github.com/hedzr/logg v0.9.11
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.50.0
 	gopkg.in/hedzr/errors.v3 v3.3.5
