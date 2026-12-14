@@ -15,7 +15,7 @@ require (
 	github.com/hedzr/is v0.9.11
 	github.com/hedzr/logg v0.9.11
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/hedzr/errors.v3 v3.3.5
 )
 
