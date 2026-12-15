@@ -1,5 +1,9 @@
 # CHANGELOG
 
+- v2.2.11 / [pgsqlogger] / [service]
+  - upgrade cmdr to v2.2.11
+  - keep the version same with cmdr.v2
+
 - v2.2.9 / [pgsqlogger] / [service]
   - upgrade cmdr to v2.2.9
   - keep the version same with cmdr.v2
