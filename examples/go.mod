@@ -7,8 +7,8 @@ replace github.com/hedzr/cmdr-addons/v2 => ../
 replace github.com/hedzr/cmdr-addons/service/v2 => ../service
 
 require (
-	github.com/hedzr/cmdr-addons/service/v2 v2.2.3
-	github.com/hedzr/cmdr-addons/v2 v2.2.9
+	github.com/hedzr/cmdr-addons/service/v2 v2.2.9
+	github.com/hedzr/cmdr-addons/v2 v2.2.11
 	github.com/hedzr/cmdr-loaders v1.4.11
 	github.com/hedzr/cmdr/v2 v2.2.11
 	github.com/hedzr/is v0.9.11
@@ -38,13 +38,13 @@ require (
 	github.com/npillmayer/nestext v0.1.3 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/zclconf/go-cty v1.20.0 // indirect
-	golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0 // indirect
-	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/exp v0.0.0-20261214193729-c46b427933ef // indirect
+	golang.org/x/mod v0.44.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
