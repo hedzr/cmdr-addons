@@ -1,5 +1,5 @@
-github.com/hedzr/is v0.9.11 h1:BawkVbcg+JH8laaBfSFLnobUZctYBmnvnwz1Mdlbp+A=
-github.com/hedzr/is v0.9.11/go.mod h1:YLNrbNUZkWBf6cOlXu0+PC2EPNiyzRcG7+fflvkC3/M=
+github.com/hedzr/is v0.9.12 h1:Rq5X1wnDZ1AWgg/O2ZHtRERAFB+sJSGmmUXQurhEhbQ=
+github.com/hedzr/is v0.9.12/go.mod h1:7fRjmTxQS5YoYpOpGkq6SlVLAOydEP1MLyhaGwxQebs=
 github.com/hedzr/logg v0.9.11 h1:QkXwIt76XoKUzpqf0k0ZO4Yv/7b22iMQVpT6z2emY5M=
 github.com/hedzr/logg v0.9.11/go.mod h1:C0I36SXLJ96YQ1/HKHASHI6z5u4zmUTy58ESicjeXBc=
 golang.org/x/net v0.65.0 h1:NiZK95UyWpPSIeZVsl5H2z+a8qIkbdgqW0FklA2Bpmw=
